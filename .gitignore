@@ -1,0 +1,51 @@
+# K6 Performance Testing Project
+
+# Ignore test reports
+reports/*.html
+reports/*.json
+reports/*.xml
+reports/*.txt
+
+# Keep reports directory structure
+!reports/README.md
+
+# Node modules (if using npm)
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# K6 cloud config
+.k6cloud
+
+# Coverage reports (if using)
+coverage/
+
+# Build artifacts
+dist/
+build/

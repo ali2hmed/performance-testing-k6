@@ -1,0 +1,34 @@
+{
+  "environment": "production",
+  "api": {
+    "baseUrl": "https://jsonplaceholder.typicode.com",
+    "timeout": 30000,
+    "retries": 3
+  },
+  "test": {
+    "defaultVUs": 10,
+    "defaultDuration": "5m",
+    "gracefulStop": "30s",
+    "setupTimeout": "60s",
+    "teardownTimeout": "60s"
+  },
+  "thresholds": {
+    "response_time": {
+      "p95": 500,
+      "p99": 1000
+    },
+    "error_rate": {
+      "max": 0.05
+    },
+    "success_rate": {
+      "min": 0.95
+    }
+  },
+  "reporting": {
+    "enabled": true,
+    "outputDir": "./reports",
+    "formats": ["html", "json"],
+    "includeMetrics": true,
+    "includeChecks": true
+  }
+}

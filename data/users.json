@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "username": "testuser1",
+    "email": "user1@example.com",
+    "role": "user"
+  },
+  {
+    "id": 2,
+    "username": "testuser2",
+    "email": "user2@example.com",
+    "role": "admin"
+  },
+  {
+    "id": 3,
+    "username": "testuser3",
+    "email": "user3@example.com",
+    "role": "user"
+  },
+  {
+    "id": 4,
+    "username": "testuser4",
+    "email": "user4@example.com",
+    "role": "moderator"
+  },
+  {
+    "id": 5,
+    "username": "testuser5",
+    "email": "user5@example.com",
+    "role": "user"
+  }
+]

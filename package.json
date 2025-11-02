@@ -1,0 +1,40 @@
+{
+  "name": "performance-testing-k6",
+  "version": "1.0.0",
+  "description": "K6 Performance Testing Suite for API Load Testing",
+  "main": "tests/main.test.js",
+  "scripts": {
+    "quickstart": "k6 run quickstart.js",
+    "test": "k6 run tests/main.test.js",
+    "test:smoke": "k6 run tests/smoke.test.js",
+    "test:load": "k6 run tests/load.test.js",
+    "test:stress": "k6 run tests/stress.test.js",
+    "test:spike": "k6 run tests/spike.test.js",
+    "test:soak": "k6 run tests/soak.test.js",
+    "test:breakpoint": "k6 run tests/breakpoint.test.js",
+    "test:workflow": "k6 run tests/workflow.test.js",
+    "test:monitoring": "k6 run tests/monitoring.test.js",
+    "test:concurrent": "k6 run tests/concurrent.test.js",
+    "test:auth": "k6 run tests/auth.test.js",
+    "test:all": "k6 run tests/main.test.js --out json=reports/results.json",
+    "test:cloud": "k6 cloud tests/main.test.js",
+    "report": "k6 run tests/main.test.js --out json=reports/summary.json",
+    "clean": "powershell -Command \"Remove-Item -Path reports/* -Recurse -Force -ErrorAction SilentlyContinue\"",
+    "install:k6": "powershell -Command \"winget install k6 --source winget\""
+  },
+  "keywords": [
+    "k6",
+    "performance",
+    "load-testing",
+    "stress-testing",
+    "api-testing",
+    "performance-testing"
+  ],
+  "author": "Performance Engineer",
+  "license": "MIT",
+  "engines": {
+    "k6": ">=0.45.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}
